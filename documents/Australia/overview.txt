@@ -1,6 +1,46 @@
 Title: Official governmental and legislative framework
-Country: Australia
+Topic: Governmental and legislative framework
+Indigenous peoples: Aboriginal and Torres Strait Islanders
+Source type: Historical records, official electoral results and Indigenous-led political statements.
+Source URL: [https://www.legislation.gov.au/C2004A04665/latest/text, https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/bd/bd2223a/23bd080, https://www.legislation.gov.au/C2004Q00685/latest/text]
+Date accessed: [12/12/2026]
+
+1. Constitutional recognition and political representation
+The Australian Constitution does not expressly recognise Aboriginal and Torres Strait Islander peoples as the First Peoples of Australia. Section 51(xxvi) enables the Commonwealth Parliament to make special laws concerning people of any race where such laws are deemed necessary. Following the 1967 referendum, this legislative power was extended to include Aboriginal people. However, this provision does not establish constitutionally protected Indigenous rights, self-government or collective political representation comparable to Section 35 of Canada's Constitution Act, 1982.
+
+Aboriginal and Torres Strait Islander peoples participate in federal elections through the same electoral framework as other Australian citizens. Australia does not have designated Indigenous parliamentary seats at the federal level. Indigenous political interests may also be communicated through statutory institutions, advisory bodies, land councils and community-controlled organisations. However, these mechanisms are not equivalent to constitutionally guaranteed Indigenous representation.
+
+2. Proposed constitutional amendment — Section 129
+The Constitution Alteration (Aboriginal and Torres Strait Islander Voice) 2023 proposed the insertion of Section 129 into the Australian Constitution. The amendment sought to recognise Aboriginal and Torres Strait Islander peoples as the First Peoples of Australia through the establishment of an Aboriginal and Torres Strait Islander Voice.
+
+Under the proposed amendment, the Voice would have been authorised to make representations to the Commonwealth Parliament and Executive Government on matters relating to Aboriginal and Torres Strait Islander peoples. Parliament would have retained authority to determine the composition, functions, powers and procedures of the Voice through legislation. The proposed institution would have operated as an advisory body rather than a separate legislative chamber and would not have possessed veto powers. As the constitutional amendment was rejected in the 2023 referendum, Section 129 did not become part of the Australian Constitution.
+
+3. Statutory recognition of Indigenous rights
+Although Australia does not have an equivalent to Canada's Section 35, Indigenous rights receive recognition through ordinary legislation and common law. The Native Title Act 1993 establishes a statutory framework for recognising and protecting native title rights and interests arising from Aboriginal and Torres Strait Islander traditional laws and customs. Native title recognition is distinct from constitutional recognition, political representation and Indigenous sovereignty. Its existence does not automatically establish independent legislative jurisdiction or unrestricted control over traditional territories.
+
+
+Title: Historical rights and electoral developments
+Topic: Historical rights and electoral developments
 Indigenous peoples: Aboriginal and Torres Strait Islanders
 Source type: Historical records, official electoral results and Indigenous-led political statements.
 Source URL: [https://aiatsis.gov.au/, https://ulurustatement.org/the-statement/view-the-statement/, https://results.aec.gov.au/29581/Website/ReferendumNationalResults-29581.htm, https://www.naa.gov.au/explore-collection/first-australians/other-resources-about-first-australians/1967-referendum]
 Date accessed: [12/12/2026]
+
+1. Historical development of Indigenous rights
+Prior to British colonisation, Aboriginal and Torres Strait Islander peoples maintained distinct systems of governance, traditional laws, cultural practices and relationships with their ancestral territories. British colonisation resulted in widespread dispossession, the disruption of Indigenous political institutions and the introduction of discriminatory government policies. Throughout the twentieth century, Indigenous political mobilisation increasingly challenged restrictions on citizenship rights, political participation, land ownership and cultural autonomy.
+
+The Commonwealth Electoral Act was amended in 1962 to extend federal voting eligibility to all Aboriginal and Torres Strait Islander adults. In 1992, the High Court's decision in Mabo v Queensland (No 2) rejected the application of terra nullius as a basis for denying pre-existing Indigenous land rights under Australian common law and recognised the existence of native title. This decision subsequently contributed to the enactment of the Native Title Act 1993.
+
+2. The 1967 referendum
+The 1967 referendum was held on 27 May 1967 and resulted in significant changes to the Australian Constitution concerning Aboriginal people. The referendum removed Section 127, which excluded Aboriginal people from certain constitutional population calculations, and amended Section 51(xxvi) to extend the Commonwealth Parliament's legislative authority to Aboriginal people. The proposal received approximately 90.77% national support and was approved by a majority of voters in all six states. However, the referendum did not itself grant Indigenous peoples voting rights, citizenship or explicit constitutional recognition as the First Peoples of Australia.
+1967 referendum results:
+Yes90.77%
+No9.23%
+
+3. The Uluru Statement from the Heart and the 2023 referendum
+The Uluru Statement from the Heart was issued in May 2017 following a series of First Nations Regional Dialogues and the National Constitutional Convention. The statement called for constitutional reform through a First Nations Voice and the establishment of a Makarrata Commission to supervise agreement-making and truth-telling. These proposals are commonly associated with the objectives of Voice, Treaty and Truth. The statement represents an important Indigenous-led political initiative, although its positions should not be attributed to every Aboriginal and Torres Strait Islander person.
+
+On 14 October 2023, Australians voted on the proposed constitutional amendment to establish an Aboriginal and Torres Strait Islander Voice. The proposal received 39.94% national support, while 60.06% voted against it. None of the six states recorded a majority in favour. Consequently, the proposal failed to satisfy the double-majority requirement under Section 128 of the Australian Constitution. The result prevented the proposed constitutional amendment from taking effect but did not remove existing Indigenous statutory rights or prevent future legislative or constitutional reform.
+2023 Voice referendum results:
+Yes39.94%
+No60.06%
