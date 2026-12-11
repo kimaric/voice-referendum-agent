@@ -1,6 +1,6 @@
 Title: Constitution Act 1982 - Section 35
-Country: Canada
 Topic: Constitutional recognition
+Indigenous peoples: First Nations, Inuit, and Métis
 Source type: Constitutional law
 Source URL: [https://thecanadianencyclopedia.ca/en/article/constitution-act-1982]
 Date accessed: [12/12/2026]
@@ -28,7 +28,7 @@ rights remains an ongoing subject of legal and political negotiation.
 
 
 Title: First Nations Peoples and Constitutional Recognition
-Country: Canada
+Indigenous peoples: First Nations, Inuit, and Métis
 Topic: History
 Source Type: [Government website]
 Source URL: [https://afn.ca/]
