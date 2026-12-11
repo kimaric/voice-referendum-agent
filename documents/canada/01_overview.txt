@@ -5,25 +5,25 @@ Source type: Constitutional law
 Source URL: [https://thecanadianencyclopedia.ca/en/article/constitution-act-1982]
 Date accessed: [12/12/2026]
 
-Section 35 of the Constitution Act, 1982, recognises and affirms the existing Aboriginal and treaty rights of the Aboriginal peoples of Canada.
-Section 35 is located in Part II of the Constitution Act, 1982, titled "Rights of the Aboriginal Peoples of Canada",
-and is distinct from the Canadian Charter of Rights and Freedoms, which constitutes Part I of the Act. Under Section 35(2),
-the constitutional definition of Aboriginal peoples includes Indian (commonly referred to today as First Nations), Inuit and Métis peoples.
-This provision represents a significant development in Canadian constitutional history, as it provides constitutional protection for
+Section 35 of the Constitution Act, 1982, recognises and affirms the existing Aboriginal and treaty rights of the Aboriginal peoples of Canada. 
+Section 35 is located in Part II of the Constitution Act, 1982, titled "Rights of the Aboriginal Peoples of Canada", 
+and is distinct from the Canadian Charter of Rights and Freedoms, which constitutes Part I of the Act. Under Section 35(2), 
+the constitutional definition of Aboriginal peoples includes Indian (commonly referred to today as First Nations), Inuit and Métis peoples. 
+This provision represents a significant development in Canadian constitutional history, as it provides constitutional protection for 
 Indigenous rights rather than leaving their recognition solely dependent on ordinary legislation and government policy.
 
-Section 35 encompasses existing Aboriginal and treaty rights, including rights associated with traditional practices,
-Aboriginal title and historical and modern treaty agreements. Section 35(3) clarifies that treaty rights include rights arising from land claims agreements,
+Section 35 encompasses existing Aboriginal and treaty rights, including rights associated with traditional practices, 
+Aboriginal title and historical and modern treaty agreements. Section 35(3) clarifies that treaty rights include rights arising from land claims agreements, 
 while Section 35(4) guarantees Aboriginal and treaty rights equally to male and female persons.
 
-However, Section 35 does not comprehensively define the nature, scope or practical application of Aboriginal rights.
-Consequently, their interpretation has developed through judicial decisions, political negotiations and agreements between Indigenous peoples
-and Canadian governments. Constitutional recognition does not automatically guarantee unrestricted Indigenous self-government,
-sovereignty or jurisdiction over traditional territories. Disputes concerning land rights, natural resource development,
+However, Section 35 does not comprehensively define the nature, scope or practical application of Aboriginal rights. 
+Consequently, their interpretation has developed through judicial decisions, political negotiations and agreements between Indigenous peoples 
+and Canadian governments. Constitutional recognition does not automatically guarantee unrestricted Indigenous self-government, 
+sovereignty or jurisdiction over traditional territories. Disputes concerning land rights, natural resource development, 
 treaty implementation and the distribution of political authority remain significant.
 
-From a political perspective, Section 35 illustrates the distinction between constitutional recognition and substantive self-determination.
-Although Indigenous rights are constitutionally protected, the extent to which Indigenous peoples can exercise these
+From a political perspective, Section 35 illustrates the distinction between constitutional recognition and substantive self-determination. 
+Although Indigenous rights are constitutionally protected, the extent to which Indigenous peoples can exercise these 
 rights remains an ongoing subject of legal and political negotiation.
 
 
@@ -35,85 +35,85 @@ Source URL: [https://afn.ca/]
 Date accessed: [12/12/2026]
 
 1. Historical challenges
-Prior to European colonisation, First Nations peoples in Canada
-maintained distinct systems of governance, laws, cultural practices
-and relationships with their traditional territories.
-Colonisation progressively undermined these institutions through land dispossession,
-forced assimilation and the imposition of European political and legal structures.
-The Indian Act of 1876 consolidated federal control over many aspects of First Nations life,
-including governance, land administration and legal status.
-The residential school system further disrupted Indigenous languages,
-cultural identities and intergenerational knowledge. First Nations were also
-excluded from the constitutional negotiations surrounding Canadian Confederation in 1867.
-These historical experiences continue to influence contemporary relationships
-between First Nations and the Canadian government, particularly regarding political autonomy,
+Prior to European colonisation, First Nations peoples in Canada 
+maintained distinct systems of governance, laws, cultural practices 
+and relationships with their traditional territories. 
+Colonisation progressively undermined these institutions through land dispossession, 
+forced assimilation and the imposition of European political and legal structures. 
+The Indian Act of 1876 consolidated federal control over many aspects of First Nations life, 
+including governance, land administration and legal status. 
+The residential school system further disrupted Indigenous languages, 
+cultural identities and intergenerational knowledge. First Nations were also 
+excluded from the constitutional negotiations surrounding Canadian Confederation in 1867. 
+These historical experiences continue to influence contemporary relationships 
+between First Nations and the Canadian government, particularly regarding political autonomy, 
 institutional trust and reconciliation.
 
 2. Constitutional and legislative framework
-The constitutional relationship between First Nations and the Canadian state is
-primarily shaped by the Constitution Act, 1867, the Indian Act, 1876, and the
-Constitution Act, 1982. Section 91(24) of the Constitution Act, 1867, granted
-the federal Parliament legislative authority over Indigenous peoples falling
-within its constitutional scope and lands reserved for them. The Indian Act subsequently
-established extensive federal control over First Nations communities. A significant development
-occurred in 1982 when Section 35 of the Constitution Act recognised and affirmed existing Aboriginal and treaty rights,
-explicitly encompassing First Nations, Inuit and Métis peoples. However,
-Section 35 did not comprehensively define the scope of these rights,
-leaving their interpretation and implementation subject to judicial decisions, legislation and political negotiations.
-The United Nations Declaration on the Rights of Indigenous Peoples Act,
-enacted in 2021, further established a framework for bringing federal laws
+The constitutional relationship between First Nations and the Canadian state is 
+primarily shaped by the Constitution Act, 1867, the Indian Act, 1876, and the 
+Constitution Act, 1982. Section 91(24) of the Constitution Act, 1867, granted 
+the federal Parliament legislative authority over Indigenous peoples falling 
+within its constitutional scope and lands reserved for them. The Indian Act subsequently 
+established extensive federal control over First Nations communities. A significant development 
+occurred in 1982 when Section 35 of the Constitution Act recognised and affirmed existing Aboriginal and treaty rights, 
+explicitly encompassing First Nations, Inuit and Métis peoples. However, 
+Section 35 did not comprehensively define the scope of these rights, 
+leaving their interpretation and implementation subject to judicial decisions, legislation and political negotiations. 
+The United Nations Declaration on the Rights of Indigenous Peoples Act, 
+enacted in 2021, further established a framework for bringing federal laws 
 into alignment with international Indigenous rights standards.
 
 3. Indigenous political actors
-The Assembly of First Nations (AFN) is a national advocacy organisation representing
-the collective interests of First Nations across Canada. Established in 1982 following
-the development of the National Indian Brotherhood, the AFN advocates for the protection of
-inherent and treaty rights, self-determination, self-government and improved socioeconomic conditions.
-Its political structure enables First Nations chiefs to establish collective priorities through national assemblies and resolutions.
-Individual First Nations governments, regional organisations, hereditary leadership structures
-and treaty organisations also play important roles in negotiations with federal and provincial governments.
-However, the AFN is not itself a government exercising jurisdiction over all First Nations,
-nor does it represent all Indigenous peoples in Canada.
+The Assembly of First Nations (AFN) is a national advocacy organisation representing 
+the collective interests of First Nations across Canada. Established in 1982 following 
+the development of the National Indian Brotherhood, the AFN advocates for the protection of 
+inherent and treaty rights, self-determination, self-government and improved socioeconomic conditions. 
+Its political structure enables First Nations chiefs to establish collective priorities through national assemblies and resolutions. 
+Individual First Nations governments, regional organisations, hereditary leadership structures 
+and treaty organisations also play important roles in negotiations with federal and provincial governments. 
+However, the AFN is not itself a government exercising jurisdiction over all First Nations, 
+nor does it represent all Indigenous peoples in Canada. 
 Inuit and Métis peoples maintain their own representative organisations and political institutions.
 
 4. Indigenous perspectives
-According to the Assembly of First Nations, First Nations peoples possess inherent
-rights and political authority that existed before European colonisation and the establishment of Canada.
-From this perspective, Indigenous rights are not privileges granted by
-the Canadian government but pre-existing rights that governments have obligations to recognise and respect.
-The AFN emphasises self-determination, self-government, treaty implementation, cultural preservation and jurisdiction over traditional territories.
-Treaties are understood as establishing continuing relationships and mutual obligations between distinct political peoples and the Crown.
-First Nations perspectives also frequently emphasise the interconnectedness of land, cultural identity, spirituality and collective wellbeing.
-Although these principles underpin much of the AFN's advocacy, individual First Nations maintain diverse political traditions,
+According to the Assembly of First Nations, First Nations peoples possess inherent 
+rights and political authority that existed before European colonisation and the establishment of Canada. 
+From this perspective, Indigenous rights are not privileges granted by 
+the Canadian government but pre-existing rights that governments have obligations to recognise and respect. 
+The AFN emphasises self-determination, self-government, treaty implementation, cultural preservation and jurisdiction over traditional territories. 
+Treaties are understood as establishing continuing relationships and mutual obligations between distinct political peoples and the Crown. 
+First Nations perspectives also frequently emphasise the interconnectedness of land, cultural identity, spirituality and collective wellbeing. 
+Although these principles underpin much of the AFN's advocacy, individual First Nations maintain diverse political traditions, 
 legal systems and perspectives on their relationships with the Canadian state.
 
 5. Political and legal achievements
-First Nations political mobilisation has contributed to significant constitutional and legislative developments in Canada.
-Indigenous opposition to the federal government's 1969 White Paper, which proposed eliminating distinct Indian legal status,
-demonstrated the capacity of collective political resistance to influence government policy. The 1973 Calder decision acknowledged
-that Aboriginal title originated from Indigenous peoples' historical occupation of land rather than solely from colonial legislation.
-Indigenous mobilisation during constitutional reform, including the Constitution Express movement, contributed to the recognition of
-Aboriginal and treaty rights under Section 35 in 1982. Subsequent judicial decisions, including Delgamuukw v British Columbia (1997)
-and Tsilhqot’in Nation v British Columbia (2014), further clarified Aboriginal title and associated land rights.
+First Nations political mobilisation has contributed to significant constitutional and legislative developments in Canada. 
+Indigenous opposition to the federal government's 1969 White Paper, which proposed eliminating distinct Indian legal status, 
+demonstrated the capacity of collective political resistance to influence government policy. The 1973 Calder decision acknowledged 
+that Aboriginal title originated from Indigenous peoples' historical occupation of land rather than solely from colonial legislation. 
+Indigenous mobilisation during constitutional reform, including the Constitution Express movement, contributed to the recognition of 
+Aboriginal and treaty rights under Section 35 in 1982. Subsequent judicial decisions, including Delgamuukw v British Columbia (1997) 
+and Tsilhqot’in Nation v British Columbia (2014), further clarified Aboriginal title and associated land rights. 
 These developments demonstrate how Indigenous political advocacy, litigation and negotiations have influenced Canada's constitutional and legislative framework.
 
 6. Unresolved political and constitutional challenges
-Despite constitutional recognition, First Nations continue to face challenges concerning the practical implementation of their rights.
-Disagreements persist over the distribution of political authority between Indigenous governments and federal and provincial institutions,
-particularly regarding land ownership, natural resource development, treaty obligations and legislative jurisdiction.
-The continued operation of the Indian Act illustrates the tension between federal administrative authority and Indigenous aspirations for self-government.
-Although Canadian law establishes obligations to consult Indigenous peoples in certain circumstances,
-disputes remain over the relationship between consultation, consent and government decision-making.
-Socioeconomic inequalities and the continuing consequences of colonial policies further complicate reconciliation.
-Canada's experience therefore demonstrates that constitutional recognition alone does not necessarily guarantee substantive
+Despite constitutional recognition, First Nations continue to face challenges concerning the practical implementation of their rights. 
+Disagreements persist over the distribution of political authority between Indigenous governments and federal and provincial institutions, 
+particularly regarding land ownership, natural resource development, treaty obligations and legislative jurisdiction. 
+The continued operation of the Indian Act illustrates the tension between federal administrative authority and Indigenous aspirations for self-government. 
+Although Canadian law establishes obligations to consult Indigenous peoples in certain circumstances, 
+disputes remain over the relationship between consultation, consent and government decision-making. 
+Socioeconomic inequalities and the continuing consequences of colonial policies further complicate reconciliation. 
+Canada's experience therefore demonstrates that constitutional recognition alone does not necessarily guarantee substantive 
 political autonomy, effective representation or the full exercise of Indigenous rights.
 
 7. Source classification and limitations
-The Assembly of First Nations is a First Nations-led national political advocacy organisation and constitutes
-a valuable primary source for understanding contemporary First Nations political positions,
-historical interpretations and constitutional aspirations. Its publications provide insight into
-Indigenous perspectives that may differ from those presented by Canadian government institutions.
-However, the AFN's materials should be understood within its institutional mandate to advocate for First Nations interests rather than
-as politically neutral accounts of Canadian constitutional law. Its positions should not automatically be attributed to every
-First Nation or to Inuit and Métis peoples. For comprehensive analysis, AFN publications should be supplemented with
+The Assembly of First Nations is a First Nations-led national political advocacy organisation and constitutes 
+a valuable primary source for understanding contemporary First Nations political positions, 
+historical interpretations and constitutional aspirations. Its publications provide insight into 
+Indigenous perspectives that may differ from those presented by Canadian government institutions. 
+However, the AFN's materials should be understood within its institutional mandate to advocate for First Nations interests rather than 
+as politically neutral accounts of Canadian constitutional law. Its positions should not automatically be attributed to every 
+First Nation or to Inuit and Métis peoples. For comprehensive analysis, AFN publications should be supplemented with 
 constitutional texts, legislation, judicial decisions, government documents and materials produced by other Indigenous organisations and individual communities.
