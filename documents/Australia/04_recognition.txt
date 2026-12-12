@@ -3,8 +3,8 @@ Country: Australia
 Indigenous peoples: Aboriginal and Torres Strait Islander peoples
 Topic: Political representation
 Source type: Official parliamentary analysis
-Source URL: https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/bd/bd2223a/23bd080
-Date accessed: 12/12/2026
+Source URL: [https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/bd/bd2223a/23bd080]
+Date accessed: [12/12/2026]
 
 ELECTORAL AND INSTITUTIONAL FRAMEWORK
 Aboriginal and Torres Strait Islander peoples participate in Australia's federal political system through ordinary electoral processes. Eligible Indigenous citizens may vote and stand for election to the House of Representatives and Senate. Australia does not have designated Indigenous parliamentary electorates at the federal level.
