@@ -5,28 +5,29 @@ from agent import load_database, llm_agent
 from research_tools import list_countries
 
 st.set_page_config(
-    page_title="Beyond Recognition",
+    page_title="Indigenous Governance Atlas",
     page_icon="🌏",
     layout="wide"
 )
 
-st.title("Beyond Recognition")
+st.title("Indigenous Governance Atlas")
 
 st.subheader(
-    "Indigenous Constitutional Research Agent"
+    "Global Indigenous Constitutional "
+    "and Legislative Research Agent"
 )
 
 st.write(
-    "Explore Indigenous rights, legislation, "
-    "constitutional recognition and political "
-    "representation across countries."
+    "Explore and compare how Indigenous peoples "
+    "around the world are recognised, represented "
+    "and protected through constitutions, "
+    "legislation and political institutions."
 )
 
 st.caption(
-    "Educational research tool. "
-    "Verify findings against original sources."
+    "Understanding Indigenous rights, "
+    "representation, governance and political power."
 )
-
 
 @st.cache_resource
 def database():
