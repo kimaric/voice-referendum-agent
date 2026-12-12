@@ -41,6 +41,14 @@ available = [
     if c != "international"
 ]
 
+language = st.selectbox(
+    "Response language / 답변 언어",
+    [
+        "Auto / 자동",
+        "English",
+        "한국어"
+    ]
+)
 
 # Choose the research mode
 mode = st.radio(
@@ -131,6 +139,7 @@ if st.button(
             f"Research mode: {mode}\n"
             f"Countries: {countries}\n"
             f"Topics: {topics}\n"
+            f"Response language: {language}\n"
             f"Question: {question}"
         )
 
