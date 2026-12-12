@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 ui_language = st.sidebar.radio(
-    "Interface language / 화면 언어",
+    "Interface language / UI 언어",
     ["English", "한국어"]
 )
 
@@ -195,7 +195,7 @@ if "result" in st.session_state:
         )
 
     st.header(
-    "연구 결과"
+    "조사 결과"
     if is_korean
     else "Research findings"
 )
