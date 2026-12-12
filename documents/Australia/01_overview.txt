@@ -3,8 +3,8 @@ Country: Australia
 Indigenous peoples: Aboriginal and Torres Strait Islander peoples
 Topic: Historical background
 Source type: Historical and institutional records
-Source URL: https://aiatsis.gov.au/
-Supplementary source: https://humanrights.gov.au/
+Source URL: [https://aiatsis.gov.au/]
+Supplementary source: [https://humanrights.gov.au/]
 Date accessed: [12/12/2026]
 
 HISTORICAL CONTEXT
