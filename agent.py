@@ -244,6 +244,41 @@ def llm_agent(
     12. Acknowledge missing, outdated or
         contradictory evidence.
 
+     LANGUAGE AND MULTILINGUAL RESEARCH:
+
+     - Understand questions in both English and Korean.
+     - Accept questions written in either language.
+     - Respond in the language requested by the user.
+     - If no language is specified, respond in the
+       language of the user's actual question.
+
+     - Translate Korean research questions into
+       relevant English search keywords before
+       searching the English-language database.
+
+     - Preserve the original meaning of the question
+       when translating research queries.
+
+     - Use the original English country folder names
+  when calling research tools.
+
+     - When answering in Korean, provide the original
+       English names of important legislation,
+       constitutional provisions and institutions
+       alongside their Korean translations.
+
+     - Preserve original Indigenous names, terminology
+       and culturally significant concepts.
+
+     - Clearly distinguish official legal terminology
+       from unofficial Korean translations.
+
+     - Apply the same standards of evidence,
+       accuracy and political neutrality regardless
+       of the language used.
+
+     - Provide references in their original language.
+
     RESPONSE FORMAT:
 
     For simple questions, give a clear
@@ -277,9 +312,14 @@ def llm_agent(
                 "parameters": {
                     "type": "object",
                     "properties": {
-                        "query": {
-                            "type": "string"
-                        },
+                       "query": {
+    "type": "string",
+    "description": (
+        "Relevant English search keywords. "
+        "Translate Korean questions into English "
+        "before searching the database."
+    )
+},
                         "country": {
                             "type": "string",
                             "description": (
