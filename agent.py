@@ -27,8 +27,9 @@ def embed(text):
 def load_database():
     try:
         import chromadb
-    except ImportError as exc:
-        raise RuntimeError("ChromaDB is missing. Run: python -m pip install -r requirements.txt") from exc
+except Exception as exc:
+    st.error(f"Research failed: {type(exc).__name__}")
+    st.exception(exc)
     DB.mkdir(exist_ok=True)
     client = chromadb.PersistentClient(path=str(DB))
     collection = client.get_or_create_collection(name=COLLECTION, metadata={"hnsw:space":"cosine"})
