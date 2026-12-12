@@ -3,9 +3,9 @@ Country: Australia
 Indigenous peoples: Aboriginal and Torres Strait Islander peoples
 Topic: Political power
 Source type: Primary legislation and Indigenous institutional information
-Source URL: https://www.legislation.gov.au/
-Relevant legislation: Aboriginal Land Rights (Northern Territory) Act 1976
-Supplementary source: https://www.nlc.org.au/
+Source URL: [https://www.legislation.gov.au/]
+Relevant legislation: [Aboriginal Land Rights (Northern Territory) Act 1976]
+Supplementary source: [https://www.nlc.org.au/]
 Date accessed: [12/12/2026]
 
 INSTITUTIONAL FRAMEWORK
