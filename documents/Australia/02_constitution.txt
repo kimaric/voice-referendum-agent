@@ -3,9 +3,9 @@ Country: Australia
 Indigenous peoples: Aboriginal and Torres Strait Islander peoples
 Topic: Constitutional recognition
 Source type: Constitutional law and official parliamentary analysis
-Source URL: https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/bd/bd2223a/23bd080
-Supplementary source: https://www.legislation.gov.au/C2004Q00685/latest/text
-Date accessed: 12/12/2026
+Source URL: [https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/bd/bd2223a/23bd080]
+Supplementary source: [https://www.legislation.gov.au/C2004Q00685/latest/text]
+Date accessed: [12/12/2026]
 
 LEGAL FRAMEWORK
 The Australian Constitution came into effect in 1901. It does not expressly recognise Aboriginal and Torres Strait Islander peoples as the First Peoples of Australia or establish a general constitutional guarantee of Indigenous rights. The 1967 referendum amended Section 51(xxvi) to extend the Commonwealth Parliament's legislative authority to Aboriginal people and removed Section 127, which excluded Aboriginal people from certain constitutional population calculations.
