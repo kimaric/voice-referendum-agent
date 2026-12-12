@@ -3,8 +3,8 @@ Country: Australia
 Indigenous peoples: Aboriginal and Torres Strait Islander peoples
 Topic: Legislation
 Source type: Primary legislation
-Source URL: https://www.legislation.gov.au/C2004A04665/latest/text
-Supplementary source: https://www.nntt.gov.au/
+Source URL: [https://www.legislation.gov.au/C2004A04665/latest/text]
+Supplementary source: [https://www.nntt.gov.au/]
 Date accessed: [12/12/2026]
 
 LEGISLATIVE FRAMEWORK
