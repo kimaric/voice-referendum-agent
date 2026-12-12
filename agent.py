@@ -8,7 +8,7 @@ import argparse, hashlib, math, os, re
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "documents"
 DB = ROOT / "chroma_db"
-COLLECTION = "indigenous_constitutional_v2"
+COLLECTION = "indigenous_constitutional_v3"
 
 # Local, deterministic hashed bag-of-words embeddings: no download/API needed.
 # Suitable for a small English teaching example, not high-quality semantic search.
@@ -66,7 +66,11 @@ def load_database():
                 f"{country}_{f.stem}_{i}"
             )
 
-            texts.append(chunk)
+            header = content.split("\n\n")[0]
+
+texts.append(
+    header + "\n\n" + chunk
+)
 
             metas.append({
                 "country": country,
@@ -88,28 +92,36 @@ def load_database():
 def search_documents(
     collection,
     query,
-    k=3,
+    k=5,
     country=None
 ):
 
-    search_options = {
-        "query_embeddings": [embed(query)],
-        "n_results": min(k, collection.count()),
-        "include": [
-            "documents",
-            "metadatas",
-            "distances"
-        ]
-    }
+    options = {}
 
-    # Filter by country if specified
     if country and country != "all":
-        search_options["where"] = {
+        options["where"] = {
             "country": country
         }
 
+    available = collection.get(
+        include=[],
+        **options
+    )
+
+    count = len(available["ids"])
+
+    if count == 0:
+        return []
+
     results = collection.query(
-        **search_options
+        query_embeddings=[embed(query)],
+        n_results=min(k, count),
+        include=[
+            "documents",
+            "metadatas",
+            "distances"
+        ],
+        **options
     )
 
     hits = []
