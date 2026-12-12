@@ -1,35 +1,210 @@
-import streamlit as st
-from agent import load_database, llm_agent
 
-st.set_page_config(page_title="Voice Referendum Agent", page_icon="📚")
-st.title("2023 Voice Referendum AI Agent")
-st.write("Ask a question about Australia's 2023 Indigenous Voice Referendum.")
-st.caption("Pilot version • AI-generated answers may contain errors. Check the retrieved evidence. Do not enter personal information.")
+import streamlit as st
+
+from agent import load_database, llm_agent
+from research_tools import list_countries
+
+st.set_page_config(
+    page_title="Beyond Recognition",
+    page_icon="🌏",
+    layout="wide"
+)
+
+st.title("Beyond Recognition")
+
+st.subheader(
+    "Indigenous Constitutional Research Agent"
+)
+
+st.write(
+    "Explore Indigenous rights, legislation, "
+    "constitutional recognition and political "
+    "representation across countries."
+)
+
+st.caption(
+    "Educational research tool. "
+    "Verify findings against original sources."
+)
+
 
 @st.cache_resource
 def database():
     return load_database()
 
-with st.form("question_form"):
-    question = st.text_area("Your question", max_chars=1000, placeholder="What was the purpose of the 2023 Voice Referendum?")
-    submitted = st.form_submit_button("Ask Agent")
-if submitted:
+
+collection = database()
+
+available = [
+    c for c in list_countries(collection)
+    if c != "international"
+]
+
+
+# Choose the research mode
+mode = st.radio(
+    "What would you like to do?",
+    ["Ask", "Explore", "Compare"],
+    horizontal=True
+)
+
+
+# Choose countries
+countries = st.multiselect(
+    "Select countries",
+    options=available,
+    format_func=lambda x: (
+        x.replace("_", " ").title()
+    )
+)
+
+
+# Choose research topics
+topics = st.multiselect(
+    "Research topics (optional)",
+    [
+        "Historical background",
+        "Constitutional recognition",
+        "Legislation",
+        "Political representation",
+        "Self-determination",
+        "Land and resource rights",
+        "Political challenges"
+    ]
+)
+
+
+# Question box
+question = st.text_area(
+    "Your question",
+    placeholder=(
+        "How are Indigenous peoples "
+        "recognised in the constitution?"
+    ),
+    height=120
+)
+
+
+if st.button(
+    "Start research",
+    type="primary"
+):
+
     st.session_state.pop("result", None)
-    if not question.strip():
+
+    if not countries:
+
+        st.warning("Select at least one country.")
+
+    elif mode == "Compare" and len(countries) < 2:
+
+        st.warning(
+            "Select at least two countries."
+        )
+
+    elif mode == "Ask" and not question.strip():
+
         st.warning("Please enter a question.")
+
     else:
+
+        if mode == "Explore" and not question.strip():
+
+            question = (
+                "Provide an accessible overview "
+                "of Indigenous constitutional "
+                "recognition, legislation, "
+                "representation and political "
+                "challenges."
+            )
+
+        elif mode == "Compare" and not question.strip():
+
+            question = (
+                "Compare Indigenous constitutional "
+                "recognition, legislation and "
+                "political representation."
+            )
+
+        objective = (
+            f"Research mode: {mode}\n"
+            f"Countries: {countries}\n"
+            f"Topics: {topics}\n"
+            f"Question: {question}"
+        )
+
         try:
-            with st.spinner("Searching documents and generating an answer..."):
-                st.session_state.result = llm_agent(database(), question.strip())
+
+            with st.status(
+                "Conducting research...",
+                expanded=True
+            ) as status:
+
+                result = llm_agent(
+                    collection,
+                    objective,
+                    countries=countries,
+                    on_event=st.write
+                )
+
+                st.session_state.result = result
+
+                status.update(
+                    label="Research run finished",
+                    state="complete"
+                )
+
         except Exception as exc:
-            st.error(f"The agent could not complete your request ({type(exc).__name__}). Please contact the pilot test organiser.")
+
+            st.error(
+                f"Research failed: "
+                f"{type(exc).__name__}"
+            )
+
+
+# Display research results
 if "result" in st.session_state:
+
     result = st.session_state.result
-    st.subheader("Answer")
+
+    if not result["complete"]:
+        st.warning(
+            "Research is incomplete. "
+            "Some evidence may be missing."
+        )
+
+    st.header("Research findings")
+
     st.markdown(result["answer"])
-    st.subheader("Retrieved evidence")
-    if not result["evidence"]:
-        st.info("No documents were retrieved for this answer.")
+
+    st.download_button(
+        "Download research report",
+        data=result["answer"],
+        file_name="research_report.md",
+        mime="text/markdown"
+    )
+
+    st.header("Evidence coverage")
+
+    for country, info in result["coverage"].items():
+
+        st.write(
+            country.replace("_", " ").title(),
+            "-",
+            info["source_count"],
+            "source files"
+        )
+
+    st.header("Retrieved evidence")
+
     for hit in result["evidence"]:
+
         with st.expander(hit["source"]):
+
             st.write(hit["text"])
+
+    with st.expander("Agent execution log"):
+
+        for message in result["logs"]:
+
+            st.write(message)
