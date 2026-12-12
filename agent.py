@@ -8,7 +8,7 @@ import argparse, hashlib, math, os, re
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "documents"
 DB = ROOT / "chroma_db"
-COLLECTION = "voice_referendum_2023"
+COLLECTION = "indigenous_constitutional_v2"
 
 # Local, deterministic hashed bag-of-words embeddings: no download/API needed.
 # Suitable for a small English teaching example, not high-quality semantic search.
