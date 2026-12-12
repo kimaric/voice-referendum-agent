@@ -75,9 +75,9 @@ def load_database():
 
             header = content.split("\n\n")[0]
 
-texts.append(
-    header + "\n\n" + chunk
-)
+            texts.append(
+                header + "\n\n" + chunk
+            )
 
             metas.append({
                 "country": country,
