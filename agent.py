@@ -25,36 +25,108 @@ def embed(text):
     return [x/norm for x in vector]
 
 def load_database():
-    try:
-        import chromadb
-    except ImportError as exc:
-        raise RuntimeError("ChromaDB is missing. Run: python -m pip install -r requirements.txt") from exc
+    import chromadb
+
     DB.mkdir(exist_ok=True)
-    client = chromadb.PersistentClient(path=str(DB))
-    collection = client.get_or_create_collection(name=COLLECTION, metadata={"hnsw:space":"cosine"})
-    files = sorted(DOCS.glob("*.txt"))
+
+    client = chromadb.PersistentClient(
+        path=str(DB)
+    )
+
+    collection = client.get_or_create_collection(
+        name=COLLECTION,
+        metadata={"hnsw:space": "cosine"}
+    )
+
+    # Search all country subfolders
+    files = sorted(DOCS.rglob("*.txt"))
+
     if not files:
-        raise RuntimeError("No text files found in documents/")
-    ids, texts, metas = [], [], []
+        raise RuntimeError("No documents found.")
+
+    ids = []
+    texts = []
+    metas = []
+
     for f in files:
+
+        country = f.parent.name
+
         content = f.read_text(encoding="utf-8")
-        # Paragraph chunks allow several retrieval hits per document.
-        for i, chunk in enumerate([x.strip() for x in content.split("\n\n") if x.strip()]):
-            ids.append(f"{f.stem}_{i}")
+
+        chunks = [
+            x.strip()
+            for x in content.split("\n\n")
+            if x.strip()
+        ]
+
+        for i, chunk in enumerate(chunks):
+
+            ids.append(
+                f"{country}_{f.stem}_{i}"
+            )
+
             texts.append(chunk)
-            metas.append({"source":f.name})
-    collection.upsert(ids=ids, documents=texts, metadatas=metas, embeddings=[embed(t) for t in texts])
-    print(f"[DATABASE] ChromaDB ready: {collection.count()} text chunks in {DB}")
+
+            metas.append({
+                "country": country,
+                "source": f.name,
+                "path": str(f.relative_to(DOCS))
+            })
+
+    collection.upsert(
+        ids=ids,
+        documents=texts,
+        metadatas=metas,
+        embeddings=[embed(t) for t in texts]
+    )
+
+    print("Database ready:", collection.count())
+
     return collection
 
-def search_documents(collection, query, k=3):
-    results = collection.query(query_embeddings=[embed(query)], n_results=min(k, collection.count()), include=["documents", "metadatas", "distances"])
-    hits=[]
-    for doc, meta, distance in zip(results["documents"][0], results["metadatas"][0], results["distances"][0]):
-        hits.append({"source":meta["source"], "text":doc, "distance":round(float(distance), 3)})
-    print(f"[TOOL] search_documents(query={query!r}) -> {len(hits)} results")
-    for h in hits:
-        print(f"       {h['source']} (distance={h['distance']})")
+def search_documents(
+    collection,
+    query,
+    k=3,
+    country=None
+):
+
+    search_options = {
+        "query_embeddings": [embed(query)],
+        "n_results": min(k, collection.count()),
+        "include": [
+            "documents",
+            "metadatas",
+            "distances"
+        ]
+    }
+
+    # Filter by country if specified
+    if country and country != "all":
+        search_options["where"] = {
+            "country": country
+        }
+
+    results = collection.query(
+        **search_options
+    )
+
+    hits = []
+
+    for doc, meta, distance in zip(
+        results["documents"][0],
+        results["metadatas"][0],
+        results["distances"][0]
+    ):
+
+        hits.append({
+            "country": meta["country"],
+            "source": meta["path"],
+            "text": doc,
+            "distance": round(float(distance), 3)
+        })
+
     return hits
 
 def demo_agent(collection, question):
