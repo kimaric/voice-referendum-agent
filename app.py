@@ -10,7 +10,18 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("Indigenous Governance Atlas")
+ui_language = st.sidebar.radio(
+    "Interface language / 화면 언어",
+    ["English", "한국어"]
+)
+
+is_korean = ui_language == "한국어"
+
+st.title(
+    "세계 원주민 거버넌스 아틀라스"
+    if is_korean
+    else "Indigenous Governance Atlas"
+)
 
 st.subheader(
     "Global Indigenous Constitutional "
@@ -183,7 +194,11 @@ if "result" in st.session_state:
             "Some evidence may be missing."
         )
 
-    st.header("Research findings")
+    st.header(
+    "연구 결과"
+    if is_korean
+    else "Research findings"
+)
 
     st.markdown(result["answer"])
 
