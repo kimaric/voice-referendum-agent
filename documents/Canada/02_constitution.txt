@@ -3,8 +3,8 @@ Country: Canada
 Indigenous peoples: First Nations, Inuit and Métis
 Topic: Constitutional recognition
 Source type: Constitutional law
-Source URL: https://laws-lois.justice.gc.ca/eng/const/
-Supplementary source: https://thecanadianencyclopedia.ca/en/article/constitution-act-1982
+Source URL: [https://laws-lois.justice.gc.ca/eng/const/]
+Supplementary source: [https://thecanadianencyclopedia.ca/en/article/constitution-act-1982]
 Date accessed: [12/12/2026]
 
 LEGAL FRAMEWORK
