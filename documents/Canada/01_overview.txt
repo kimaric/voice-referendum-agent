@@ -3,8 +3,8 @@ Country: Canada
 Indigenous peoples: First Nations, Inuit and Métis
 Topic: Historical background
 Source type: Indigenous-led historical and political accounts
-Source URL: https://afn.ca/
-Supplementary source: https://nctr.ca/
+Source URL: [https://afn.ca/]
+Supplementary source: [https://nctr.ca/]
 Date accessed: [12/12/2026]
 
 HISTORICAL CONTEXT
