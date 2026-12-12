@@ -15,21 +15,49 @@ from research_tools import (
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "documents"
 DB = ROOT / "chroma_db"
-COLLECTION = "indigenous_constitutional_v3"
+COLLECTION = "indigenous_multilingual_v1"
 
 # Local, deterministic hashed bag-of-words embeddings: no download/API needed.
 # Suitable for a small English teaching example, not high-quality semantic search.
-DIM = 384
+
+from openai import OpenAI
+
+EMBEDDING_MODEL = "text-embedding-3-small"
 
 def embed(text):
-    vector = [0.0] * DIM
-    for word in re.findall(r"[a-z0-9]+", text.lower()):
-        digest = hashlib.sha256(word.encode()).digest()
-        idx = int.from_bytes(digest[:4], "big") % DIM
-        sign = 1 if digest[4] % 2 else -1
-        vector[idx] += sign
-    norm = math.sqrt(sum(x*x for x in vector)) or 1
-    return [x/norm for x in vector]
+
+    client = OpenAI()
+
+    response = client.embeddings.create(
+        model=EMBEDDING_MODEL,
+        input=text
+    )
+
+    return response.data[0].embedding
+
+def embed_documents(texts):
+
+    client = OpenAI()
+
+    embeddings = []
+
+    batch_size = 100
+
+    for i in range(0, len(texts), batch_size):
+
+        batch = texts[i:i + batch_size]
+
+        response = client.embeddings.create(
+            model=EMBEDDING_MODEL,
+            input=batch
+        )
+
+        embeddings.extend(
+            item.embedding
+            for item in response.data
+        )
+
+    return embeddings
 
 def load_database():
     import chromadb
@@ -89,7 +117,7 @@ def load_database():
         ids=ids,
         documents=texts,
         metadatas=metas,
-        embeddings=[embed(t) for t in texts]
+        embeddings=embed_documents(texts)
     )
 
     print("Database ready:", collection.count())
